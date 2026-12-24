@@ -297,7 +297,7 @@ html{scroll-padding-top:var(--header-height)!important}
 #home .intro{text-align:justify!important;text-align-last:left!important}
 #connect>footer{position:absolute!important;left:50%!important;bottom:20px!important;transform:translateX(-50%)!important;width:max-content!important;margin:0!important;padding:0!important;text-align:center!important;grid-column:auto!important}
 #about .section-content{padding-bottom:58px}
-#about .section-content>.lead{font-size:clamp(1.3rem,2.1vw,1.85rem)!important;line-height:1.42!important;max-width:660px!important;text-align:justify!important;text-align-last:left!important;margin:0 0 18px!important}
+#about .section-content>.lead{font-size:clamp(1.3rem,1.8vw,1.65rem)!important;line-height:1.42!important;max-width:660px!important;text-align:justify!important;text-align-last:left!important;margin:0 0 18px!important}
 #about .section-content>.lead em{font-style:italic;color:#454C3D}
 #about .section-content>p{text-align:justify;line-height:1.5;margin:0 0 7px}
 #home h1{width:100%;max-width:100%;font-size:clamp(3.1rem,5.9vw,5.8rem);text-align:left;text-align-last:left}
