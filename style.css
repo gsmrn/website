@@ -309,3 +309,56 @@ html{scroll-padding-top:var(--header-height)!important}
 #portfolio .filter-row .filters{margin:0!important}
 #portfolio .filter-label{flex:0 0 auto;font:500 10px var(--mono);letter-spacing:.08em;color:#454C3D}
 #portfolio .type-filters{margin:0!important}
+
+/* Phone layouts: keep every section readable without widening the page. */
+@media (max-width:760px), (max-width:920px) and (max-height:520px){
+  html,body{width:100%;overflow-x:hidden;scroll-snap-type:none}
+  .site-header{height:64px!important;padding:0 12px!important;gap:10px;justify-content:space-between}
+  .wordmark{font-size:1rem;white-space:nowrap;flex:0 0 auto}
+  .site-header nav{min-width:0;gap:clamp(6px,2vw,13px);justify-content:flex-end;flex:1 1 auto}
+  .site-header nav a{font-size:clamp(.61rem,1.7vw,.76rem);white-space:nowrap}
+  .hero,.section,.connect{height:auto!important;min-height:calc(100svh - 64px)!important;max-height:none!important;overflow:visible!important;scroll-margin-top:64px;padding-left:7vw!important;padding-right:7vw!important}
+  .hero{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:0;padding-top:88px!important;padding-bottom:38px!important}
+  .hero-copy{order:1;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;transform:none!important}
+  #home h1{font-size:clamp(2.15rem,8.8vw,4rem)!important;line-height:1.03!important;overflow-wrap:normal}
+  #home .intro{width:100%!important;max-width:none!important;margin:17px 0 0!important;text-align:left!important;text-align-last:left!important;line-height:1.65}
+  #home .home-photo{position:relative;inset:auto;order:2;display:block;width:min(72vw,280px);height:auto;aspect-ratio:3/4;object-fit:cover;align-self:center;margin:26px 0 0;transform:none;border-radius:8px}
+  .about{display:flex;flex-direction:column;justify-content:flex-start;gap:20px;padding-top:88px!important;padding-bottom:82px!important}
+  .about>.section-label{position:static;transform:none!important;flex-direction:row;align-items:baseline;gap:14px;margin:0}
+  .about>.section-content{width:100%;max-width:none;margin:0!important;padding:0 0 24px!important;min-width:0}
+  #about .section-content>.lead{max-width:none!important;margin-bottom:18px!important;text-align:left!important;text-align-last:left!important;overflow-wrap:anywhere}
+  #about .section-content>p:not(.lead){max-width:none!important;text-align:left!important;overflow-wrap:anywhere}
+  .portfolio{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:10px;padding-top:88px!important;padding-bottom:82px!important;min-width:0}
+  .portfolio>.section-label{margin:0 0 4px;align-self:flex-start}
+  .portfolio>.section-content{width:100%;max-width:none;min-width:0;margin:0!important}
+  #portfolio .section-intro{max-width:none;margin-bottom:14px}
+  #portfolio .portfolio-controls{width:100%;gap:12px!important}
+  #portfolio .filter-row{width:100%;align-items:flex-start;flex-wrap:wrap;gap:7px 9px}
+  #portfolio .filter-row .filters,#portfolio .type-filters{width:100%;flex-wrap:wrap!important;overflow:visible!important;max-height:none!important;gap:8px!important}
+  #portfolio .filter{padding:9px 13px;white-space:normal!important;line-height:1.2}
+  #portfolio .type-filter{padding:8px 12px;line-height:1.2}
+  #portfolio .carousel-shell{width:100%;min-width:0;padding:0 34px;margin-top:14px}
+  #portfolio .project-track{width:100%;height:auto!important;max-height:none!important;min-height:0!important;grid-auto-columns:100%!important;gap:12px;overflow-x:auto;overflow-y:visible}
+  #portfolio .project-card{width:100%!important;min-width:0!important;height:auto!important;min-height:0!important;overflow:visible!important}
+  #portfolio .media,#portfolio .project-card.square-video-card>.media.square-media{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:16/9!important;align-self:stretch!important}
+  #portfolio .media img{width:100%;height:100%;object-fit:cover}
+  #portfolio .card-body{padding:12px 13px!important;overflow:visible!important}
+  #portfolio .project-card .card-body p{overflow:visible!important;max-height:none!important;white-space:normal;overflow-wrap:anywhere;line-height:1.45!important}
+  #portfolio .arrow{top:50%;transform:translateY(-50%);width:30px;height:30px}
+  .connect{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;gap:20px;padding-top:88px!important;padding-bottom:78px!important}
+  .connect>.section-label{position:static;transform:none!important;flex-direction:row;align-items:baseline;gap:14px;margin:0}
+  .connect>div:nth-child(2){width:100%;max-width:100%;min-width:0;margin:0!important}
+  .connect .lead{font-size:clamp(2rem,8vw,3.5rem);overflow-wrap:anywhere}
+  .connect .socials{flex-wrap:wrap;gap:16px 22px}
+  #connect>footer{position:absolute!important;left:50%!important;right:auto!important;bottom:18px!important;transform:translateX(-50%)!important;width:max-content!important;max-width:86%;white-space:normal;text-align:center!important;margin:0!important;padding:0!important}
+}
+@media (max-width:420px){
+  .site-header{padding:0 9px!important;gap:6px}
+  .wordmark{font-size:.88rem}
+  .site-header nav{gap:6px}
+  .site-header nav a{font-size:.6rem}
+  .hero{padding-top:82px!important}
+  #home h1{font-size:clamp(2rem,8.5vw,2.5rem)!important}
+  #portfolio .carousel-shell{padding-left:30px;padding-right:30px}
+  #portfolio .arrow{width:26px;height:26px;font-size:16px}
+}
